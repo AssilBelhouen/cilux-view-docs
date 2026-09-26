@@ -41,3 +41,5 @@ The initial foundation commits use actual creation dates. Additional preparation
 ## Additional preparation specifications
 
 - [Explain Service ports and configured permissions](guides/service-to-policy-walkthrough.md)
+
+- [Read permissions and traffic without conflating them](guides/reading-network-evidence.md)
