@@ -43,3 +43,5 @@ The initial foundation commits use actual creation dates. Additional preparation
 - [Explain Service ports and configured permissions](guides/service-to-policy-walkthrough.md)
 
 - [Read permissions and traffic without conflating them](guides/reading-network-evidence.md)
+
+- [Define operator triage by component boundary](guides/operator-incident-triage.md)
