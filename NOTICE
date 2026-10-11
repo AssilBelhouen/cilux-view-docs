@@ -1,0 +1,4 @@
+Cilux View
+Copyright 2026 Cilux View contributors
+
+Original specifications inspired by the repository organization and development practices of KubeOrch (https://github.com/KubeOrch). No KubeOrch application implementation is copied. Cilium, Hubble, Flux and Kubernetes remain independent upstream projects; no affiliation or certification is claimed.

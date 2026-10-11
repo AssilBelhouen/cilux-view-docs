@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.validation/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*kubeconfig*
+!docs/kubeconfig-reference.md
+node_modules/
+.DS_Store

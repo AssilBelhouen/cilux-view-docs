@@ -1,0 +1,22 @@
+name: Specification change
+description: Propose an original requirement, design correction or acceptance scenario
+title: "[spec] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and affected user
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sources, affected contracts and proposed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance and failure scenarios
+    validations:
+      required: true
